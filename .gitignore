@@ -1,0 +1,25 @@
+# Local datasets (keep folder placeholders)
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+/data/model_ready/*
+!/data/model_ready/.gitkeep
+
+# Python / notebooks
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets and generated artifacts
+.env
+.env.*
+!.env.example
+*.pkl
+*.joblib
+*.pt
+*.pth
+.DS_Store
